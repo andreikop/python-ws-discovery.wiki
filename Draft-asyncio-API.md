@@ -10,3 +10,4 @@ Some ideas:
 
 * allow for registering async callbacks for when a (particular type of) message is received
 * expose awaitables for when a (particular type of) message is received
+* expose higher-level awaitables with discovery outcome semantics e.g. "service found", possibly returning all related objects ie. service, message, etc.
