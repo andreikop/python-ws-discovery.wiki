@@ -7,4 +7,4 @@ Support the following use cases using asyncio semantics (awaitable operations).
 
 ## Receiving data
 
-
+* receiving [[WS-Discovery SOAPEnvelope messages|https://python-ws-discovery.readthedocs.io/en/latest/envelope.html#wsdiscovery.envelope.SoapEnvelope]] as [[defined|https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon.envReceived]] in [the generic base daemon](https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon)
