@@ -8,5 +8,5 @@
 
 Some ideas:
 
-* callbacks for when a (particular type of) message is received; this does not necessarily benefit asyncio-based apps specifically however
-* awaitables for when a (particular type of) message is received
+* allow for registering callbacks for when a (particular type of) message is received; this does not necessarily benefit asyncio-based apps specifically however
+* expose awaitables for when a (particular type of) message is received
