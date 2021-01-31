@@ -1,4 +1,4 @@
-1. Support the following basic use cases using asyncio semantics (awaitable operations):
+Support the following basic data communications use cases with asyncio semantics (awaitable operations):
 
 ### Sending data
 
