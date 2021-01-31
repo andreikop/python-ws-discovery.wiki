@@ -1,4 +1,4 @@
-Support the following uses.
+Support the following use cases using asyncio semantics (awaitable operations).
 
 ## Sending data
 
