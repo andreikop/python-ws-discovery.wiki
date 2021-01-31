@@ -1,4 +1,4 @@
-1. ### Support the following basic data communications use cases with asyncio semantics (awaitable operations):
+### 1. Support the following basic data communications use cases with asyncio semantics (awaitable operations):
 
 **Sending data**
 
@@ -9,6 +9,6 @@
 
 * receiving WS-Discovery SOAPEnvelope [[message objects|https://python-ws-discovery.readthedocs.io/en/latest/envelope.html#wsdiscovery.envelope.SoapEnvelope]] as [[defined|https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon.envReceived]] in the generic [base daemon](https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon)
 
-Support additional use cases for integrating WS-Discovery into asyncio-based applications
+### 2. Support additional use cases for integrating WS-Discovery into asyncio-based applications ###
 
 * TBD
