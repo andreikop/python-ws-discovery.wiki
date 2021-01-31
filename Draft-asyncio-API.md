@@ -3,8 +3,8 @@ Support the following use cases using asyncio semantics (awaitable operations).
 ## Sending data
 
 * sending WS-Discovery SOAPEnvelope [[messages|https://python-ws-discovery.readthedocs.io/en/latest/envelope.html#wsdiscovery.envelope.SoapEnvelope]] as defined in the generic [base daemon](https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon)
-* sending [[WS-Discovery UDP messsages|https://python-ws-discovery.readthedocs.io/en/latest/udp.html#wsdiscovery.udp.UDPMessage]]
+* sending WS-Discovery [[UDP messsages|https://python-ws-discovery.readthedocs.io/en/latest/udp.html#wsdiscovery.udp.UDPMessage]]
 
 ## Receiving data
 
-* receiving [[WS-Discovery SOAPEnvelope [[messages|https://python-ws-discovery.readthedocs.io/en/latest/envelope.html#wsdiscovery.envelope.SoapEnvelope]] as [[defined|https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon.envReceived]] in the generic [base daemon](https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon)
+* receiving WS-Discovery SOAPEnvelope [[messages|https://python-ws-discovery.readthedocs.io/en/latest/envelope.html#wsdiscovery.envelope.SoapEnvelope]] as [[defined|https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon.envReceived]] in the generic [base daemon](https://python-ws-discovery.readthedocs.io/en/latest/daemon.html#wsdiscovery.daemon.Daemon)
